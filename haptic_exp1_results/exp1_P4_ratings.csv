@@ -1,0 +1,6 @@
+﻿pid,block,confusion,discomfort
+P4,1A-obstacle,2,2
+P4,1A-avoid,1,1
+P4,1B-count,2,1
+P4,1B-interval,4,1
+P4,1B-intensity,5,1
